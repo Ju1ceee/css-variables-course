@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Урок 06 — JS і CSS-змінні</title>
+  <link rel="stylesheet" href="solution.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Інтерактивна панель</h1>
+    <p>Тема + акцент керуються JavaScript-ом через CSS-змінні</p>
+  </header>
+
+  <main class="main">
+    <section class="card">
+      <h2>Демо-картка</h2>
+      <p>Спробуй змінити акцентний колір через пікер унизу — кнопки і заголовки оновляться миттєво.</p>
+      <button class="btn" type="button">Кнопка з акцентом</button>
+    </section>
+
+    <section class="card">
+      <h2>Ще одна картка</h2>
+      <p>Тема перемикається кнопкою «Перемкнути тему». Скидання повертає все до дефолтів.</p>
+      <button class="btn" type="button">Ще одна кнопка</button>
+    </section>
+  </main>
+
+  <aside class="controls">
+    <label class="control">
+      <span>Акцент:</span>
+      <input type="color" id="accent-picker" value="#3498db">
+    </label>
+    <button id="theme-toggle" class="btn" type="button">Перемкнути тему</button>
+    <button id="reset" class="btn" type="button">Скинути</button>
+  </aside>
+
+  <script src="solution.js"></script>
+</body>
+</html>
